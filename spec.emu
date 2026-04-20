@@ -1409,6 +1409,17 @@ contributors: Daniel Ehrenberg, Nicolò Ribaudo
                 It contains host-defined data to pass from the LoadRequestedModules caller to HostLoadImportedModule.
               </td>
             </tr>
+            <tr>
+              <td>
+                <ins>[[BlockedInternalImports]]</ins>
+              </td>
+              <td>
+                <ins>A List of BlockedInternalImport Records</ins>
+              </td>
+              <td>
+                <ins>It is a list representing the internal imports that cannot be handled yet, because the internal modules are imported from another module that hasn't been loaded yet.</ins>
+              </td>
+            </tr>
           </table>
         </emu-table>
 
