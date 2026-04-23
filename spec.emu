@@ -2086,7 +2086,7 @@ contributors: Daniel Ehrenberg, Nicolò Ribaudo
                 1. If _d_ is a |FunctionDeclaration|, a |GeneratorDeclaration|, an |AsyncFunctionDeclaration|, or an |AsyncGeneratorDeclaration|, then
                   1. Let _fo_ be InstantiateFunctionObject of _d_ with arguments _env_ and _privateEnv_.
                   1. Perform ! _env_.InitializeBinding(_dn_, _fo_).
-            1. <ins>For each Record _m_ in _m_.[[VisibleModuleDeclarations]], do</ins>
+            1. <ins>For each Record _m_ in _module_.[[VisibleModuleDeclarations]], do</ins>
               1. <ins>TODO: _m_.[[VisibleModuleDeclarations]] doesn't contain module declarations imported from other files, but they should all be included.</ins>
               1. <ins>Perform AddModuleDeclaration(_m_.[[Name]], _m.[[Module]], _env_).</ins>
               1. <ins>Let _mo_ be GetModuleObject(_m_.[[Module]]).</ins>
